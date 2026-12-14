@@ -1,2 +1,4 @@
 Hola desde PC 1 
 Hola desde PC 2 
+
+esto fue una prueba de como usar GIT
